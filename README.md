@@ -25,3 +25,9 @@ Plan a sign-in page, assign work to specialists and review the proposed changes 
 [The Hidden Launchpad](./hidden-launchpad/README.md) · [PDF](./hidden-launchpad/Hidden-Launchpad.pdf?raw=1)
 
 Follow an illustrative contribution through Pre-Launch Token Access. See what the server requests, what it records and which privacy and distribution claims still need evidence.
+
+## THE DROP
+
+[Issue 001 · Five tools to explore for free](./the-drop-001/README.md) · [PDF](./the-drop-001/THE-DROP-001.pdf?raw=1)
+
+Compare Coordigent, Scrawl, AgentID, HINT and Digg. Check supported platforms and what each free option includes.
