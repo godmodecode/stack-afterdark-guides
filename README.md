@@ -19,3 +19,9 @@ Install the terminal edition, organise workspaces, check blocked agents and reco
 [Your first AI team with Sharkly](./sharkly/README.md) · [PDF](./sharkly/Sharkly-Setup.pdf?raw=1)
 
 Plan a sign-in page, assign work to specialists and review the proposed changes before merging.
+
+## DeFi code reviews
+
+[The Hidden Launchpad](./hidden-launchpad/README.md) · [PDF](./hidden-launchpad/Hidden-Launchpad.pdf?raw=1)
+
+Follow an illustrative contribution through Pre-Launch Token Access. See what the server requests, what it records and which privacy and distribution claims still need evidence.
